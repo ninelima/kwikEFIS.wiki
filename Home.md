@@ -1,6 +1,6 @@
 Welcome to the kwikEFIS wiki!
 
-![](http://members.iinet.net.au/~ninelima/efis/img/image003-shd.png)
+![](http://members.iinet.net.au/~ninelima/efis/img/logo.jpg)
 [Kwik EFIS homepage](http://members.iinet.net.au/~ninelima/efis/)
 
 Kwik EFIS is a Glass Cockpit application designed to work on most  Android
