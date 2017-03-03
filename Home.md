@@ -22,4 +22,4 @@ rudimentary and works like a crude flight simulator.  The heading and  altitude
 can be changed by pitching and banking the device. The speed  runs up and down
 automatically based on the pitch.
 
-**[Screenshots]**(http://members.iinet.net.au/~ninelima/efis/gallery.html)
+[**Screenshots**](http://members.iinet.net.au/~ninelima/efis/gallery.html)
