@@ -1,5 +1,8 @@
 Welcome to the kwikEFIS wiki!
 
+
+![](http://members.iinet.net.au/~ninelima/efis/img/image003-shd.png)
+
 [Kwik EFIS homepage](http://members.iinet.net.au/~ninelima/efis/)
 
 **About**
